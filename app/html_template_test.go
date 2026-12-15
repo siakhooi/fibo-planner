@@ -149,7 +149,7 @@ func TestParseAppTemplatesCustomLegalBodyReplacesCopyOnly(t *testing.T) {
 		{
 			name:    "privacy.html",
 			custom:  `id="CUSTOM-PRIVACY">Hosted privacy.`,
-			stock:   "does not use advertising trackers",
+			stock:   "localStorage",
 			heading: "<h1>Privacy Policy</h1>",
 			crumb:   `Fibo Planner</a> · Privacy Policy`,
 		},
@@ -211,7 +211,7 @@ func TestParseAppTemplatesCustomLegalBodyOneFileLeavesOthersStock(t *testing.T) 
 	}
 
 	privacy := executeNamed(t, tmpl, "privacy.html")
-	if !strings.Contains(privacy, "does not use advertising trackers") {
+	if !strings.Contains(privacy, "localStorage") {
 		t.Fatal("privacy should keep stock copy")
 	}
 	terms := executeNamed(t, tmpl, "terms.html")
@@ -718,7 +718,7 @@ func assertStockPages(t *testing.T, tmpl *template.Template) {
 	if !strings.Contains(privacy, "<title>Privacy Policy · Fibo Planner</title>") {
 		t.Fatal("privacy.html missing title")
 	}
-	if !strings.Contains(privacy, "does not use advertising trackers") {
+	if !strings.Contains(privacy, "localStorage") {
 		t.Fatal("privacy.html missing stock copy")
 	}
 	terms := executeNamed(t, tmpl, "terms.html")

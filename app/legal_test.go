@@ -29,12 +29,12 @@ func TestLegalPages(t *testing.T) {
 			path: "/privacy",
 			want: []string{
 				"<title>Privacy Policy · Fibo Planner</title>",
-				"Last updated: September 2026",
-				"does not use advertising trackers",
+				"Last updated: December 15, 2026",
 				"cdn.jsdelivr.net",
-				"visitor-count badge",
-				"process access log does not record",
-				"Changes to This Policy",
+				"localStorage",
+				"30 minutes",
+				"issue tracker is public",
+				"PRIVACY.md",
 			},
 		},
 		{
