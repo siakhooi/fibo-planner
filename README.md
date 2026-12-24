@@ -28,7 +28,7 @@ That sample is built from [fibo-planner-on-gcp](https://github.com/siakhooi/fibo
 
 ## Run it
 
-Install a release binary with Homebrew, Scoop, APT, RPM, a GitHub release archive, or `go install`. Steps, flags, Docker, and Kubernetes are in [INSTALL.md](INSTALL.md).
+Install a release binary with Homebrew, Scoop, Windows winget, APT, RPM, a GitHub release archive, or `go install`. Steps, flags, Docker, and Kubernetes are in [INSTALL.md](INSTALL.md).
 
 From a checkout:
 

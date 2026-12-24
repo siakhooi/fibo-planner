@@ -14,6 +14,7 @@ The process listens on `:8080`. Flags, environment variables, Kubernetes, and cu
 | [Scoop](#scoop)                   | Windows (x86_64)                                           |
 | [APT](#apt-debian-and-ubuntu)     | Debian and Ubuntu (amd64, arm64)                           |
 | [RPM](#rpm-yum-and-dnf)           | yum and dnf (x86_64, aarch64)                              |
+| [Winget](#windows-winget)         | Windows (x86_64)                                           |
 | [GitHub release](#github-release) | Linux, macOS, and Windows archives, plus `.deb` and `.rpm` |
 | [go install](#go-install)         | Any machine with the Go toolchain                          |
 | [Docker](#docker)                 | Any machine with Docker                                    |
@@ -81,6 +82,17 @@ As root:
 curl -L https://siakhooi.github.io/rpms/siakhooi-rpms.repo -o /etc/yum.repos.d/siakhooi-rpms.repo
 yum install fibo-planner
 ```
+
+
+## Windows (winget)
+
+Install [Windows Package Manager (winget)](https://learn.microsoft.com/en-us/windows/package-manager/winget/) if it is not already available (it ships with recent Windows 10 and Windows 11 via App Installer). Then run:
+
+```powershell
+winget install -e --id SiakHooi.FiboPlanner
+```
+
+Verify installation with `fibo-planner --version`.
 
 ## GitHub release
 
