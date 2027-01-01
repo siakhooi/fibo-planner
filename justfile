@@ -1,20 +1,17 @@
 set shell := ["bash", "-cuo", "pipefail"]
+[private]
 default:
 	@just --list
 
-all: check docker-build build-release
-
 check: fmt-check lint test build
+all: check docker-build build-release
 
 fmt-check:
 	./scripts/fmt-check.sh
-
 lint:
 	./scripts/lint.sh
-
 test:
 	./scripts/test.sh
-
 build:
 	./scripts/build.sh
 
