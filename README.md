@@ -1,5 +1,12 @@
 # Fibo Planner
 
+![GitHub](https://img.shields.io/github/license/siakhooi/fibo-planner?logo=github)
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/siakhooi/fibo-planner?label=GPR%20release&logo=github)
+![workflow](https://github.com/siakhooi/fibo-planner/actions/workflows/build.yaml/badge.svg)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=siakhooi_fibo-planner&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=siakhooi_fibo-planner)
+[![Wise](https://img.shields.io/badge/Funding-Wise-33cb56.svg?logo=wise)](https://wise.com/pay/me/siakn3)
+![visitors](https://hit-tztugwlsja-uc.a.run.app/?outputtype=badge&counter=ghmd-fibo-planner)
+
 Fibo Planner is a lightweight, real-time planning poker app for agile teams. Open a room, share the link, and estimate stories on a modified Fibonacci scale until the team agrees on effort.
 
 No accounts, no database, no extra services. A single Go binary (or Docker image) serves the UI and keeps everyone in sync over WebSockets.
@@ -56,13 +63,3 @@ Then open [http://localhost:8080](http://localhost:8080).
 
 - https://sonarcloud.io/project/overview?id=siakhooi_fibo-planner
 - https://qlty.sh/gh/siakhooi/projects/fibo-planner
-
-## Badges
-
-![GitHub](https://img.shields.io/github/license/siakhooi/fibo-planner?logo=github)
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/siakhooi/fibo-planner?label=GPR%20release&logo=github)
-![workflow](https://github.com/siakhooi/fibo-planner/actions/workflows/build.yaml/badge.svg)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=siakhooi_fibo-planner&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=siakhooi_fibo-planner)
-
-[![Wise](https://img.shields.io/badge/Funding-Wise-33cb56.svg?logo=wise)](https://wise.com/pay/me/siakn3)
-![visitors](https://hit-tztugwlsja-uc.a.run.app/?outputtype=badge&counter=ghmd-fibo-planner)
